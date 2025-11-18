@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Online - Proyecto Final</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section id="seccion-login" class="seccion-login">
+        <div class="login-container">
+            <h2>Iniciar Sesión</h2>
+            <p>Usa las credenciales de la API pública (FakeStoreAPI)</p>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="username">Usuario (ej: mor_2314)</label>
+                    <input type="text" id="username" value="mor_2314" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Clave (ej: 83r5^_)</label>
+                    <input type="password" id="password" value="83r5^_" required>
+                </div>
+                <button type="submit" class="btn-login">Entrar</button>
+                <p id="login-error" class="error-msg"></p>
+            </form>
+        </div>
+    </section>
+
+    <section id="seccion-tienda" class="seccion-tienda" style="display: none;">
+        
+        <header class="header-tienda">
+            <h1>Mi Tienda Online</h1>
+            <p>Productos cargados desde Fake Store API</p>
+        </header>
+        <div class="tienda-layout">
+            <main id="catalogo-productos" class="catalogo-productos">
+                </main>
+
+            <aside id="carrito" class="carrito-compras">
+                <h2>Carrito</h2>
+                <div id="carrito-items-container">
+                    <p>El carrito está vacío.</p>
+                </div>
+                <hr>
+                <p class="carrito-total">
+                    <strong>Total: $<span id="carrito-total-precio">0.00</span></strong>
+                </p>
+            </aside>
+        </div>
+
+    </section>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
